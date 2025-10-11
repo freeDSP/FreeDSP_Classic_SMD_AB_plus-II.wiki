@@ -46,9 +46,16 @@ This board has the following additional features compared with FreeDSP Classic S
 [P2_3wayCrossoVer_96k.dspproj]  
 (https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/blob/main/SIGMA%20STUDIO/P2_3wayCrossoVer_96k.dspproj)
 	
-[P2_VariF2wayLow.dspproj] A 2way L-R variable Crossover Frequency Channel Divider  (for SubWoofer)
-(https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/blob/main/SIGMA%20STUDIO/P2_VariF2wayLow.dspproj)
-   
+[LR4 Variable Crossover Frequency Channel Divider]A 2-way L-R variable Crossover Frequency Channel Divider  
+(https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/70d283c2b25c3228db1265133f4c7356cd3415f6)
+	
+
+[P2_VariF2wayLow.dspproj] A 2way L-R variable Crossover Frequency Channel Divider  (for SubWoofer)  
+(https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/blob/main/SIGMA%20STUDIO/P2_VariF2wayLow.dspproj)  
+
+[P2_VariF2wayHigh_HPF.dspproj]  
+(https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/blob/main/SIGMA%20STUDIO/P2_VariF2wayHigh_HPF.dspproj)
+	  
 [P2_3wayCrossoVer_192k.dspproj]  
 (https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/blob/main/SIGMA%20STUDIO/P2_3wayCrossoVer_192k.dspproj)
 	
