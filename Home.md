@@ -3,7 +3,7 @@
 ## Block Diagram
 This board has the following additional features compared with FreeDSP Classic SMD A/B.
 
-* PCM5102 2ch DAC Output (Total 6ch outputs)
+* Additional PCM5102 2ch DAC Output (Total 6ch outputs)
 * Embedded FreeUSBi I/F Circuity
 
 ![BloackDiagram](https://github.com/user-attachments/assets/9768ee7c-52d2-4d32-9652-3c6b7e2a287d)
