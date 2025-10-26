@@ -38,35 +38,5 @@ This board has the following additional features compared with FreeDSP Classic S
 
 
 ## Misc. Projects  
-	
 
 [Volume Test fs=192kHz](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/blob/main/SIGMA%20STUDIO/P2_ThroughVolumeTest192k.dspproj)  
-
-[Application Examples](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/796d50e27f956122321079bef0bc5b55df0ac366)
-
-	
-[Application Examples](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/796d50e27f956122321079bef0bc5b55df0ac366)
-	
-	
-[Add files via upload](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/1b9f707091c4d6c106b3a0c6000dccd4c293f1e3)
-	
-	
-
-[Application Examples](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/796d50e27f956122321079bef0bc5b55df0ac366)
-	
-	
-[Application Examples](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/796d50e27f956122321079bef0bc5b55df0ac366)
-	
-	
-[Application Examples](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/796d50e27f956122321079bef0bc5b55df0ac366)
-		
-[Add files via upload](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/98d0d3ead445daf06c892a11d753557a144cd1c7)
-	
-	
-[Add files via upload](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/f07f02feddd9777e3e18932b0a14dc6ec4fa0c78)
-	
-	
-[Add files via upload](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/405d93fc4a47f27b58de8dba8b3aa44e6806ab87)
-	
-	
-[Add files via upload](https://github.com/freeDSP/FreeDSP_Classic_SMD_AB_plus-II/commit/f07f02feddd9777e3e18932b0a14dc6ec4fa0c78)
